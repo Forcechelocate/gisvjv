@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "wickra-terminal"
+abstract: >-
+  A streaming trading terminal built on the Wickra core: one data-driven core
+  exposed in ten languages, with a native TUI and a Web front-end as two renderers
+  over it. Panels emit view-models, so one core drives every front-end, and 497 of
+  the Wickra indicators are constructible by name from a config or at run time.
+type: software
+version: "0.2.3"
+date-released: "2026-11-27"
+authors:
+  - alias: kingchenc
+    email: support@wickra.org
+    website: "https://wickra.org"
+repository-code: "https://github.com/wickra-lib/wickra-terminal"
+url: "https://terminal.wickra.org"
+license:
+  - MIT
+  - Apache-2.0
+keywords:
+  - trading
+  - terminal
+  - tui
+  - streaming
+  - charts
+  - technical-analysis

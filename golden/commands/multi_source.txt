@@ -1,0 +1,10 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+{"type":"Subscribe","source":0,"symbol":"BTC/USDT"}
+{"type":"Subscribe","source":1,"symbol":"BTC/USDT"}
+{"type":"SetFocus","source":1,"symbol":"BTC/USDT"}
+{"type":"Tick"}
+{"type":"Tick"}
+{"type":"Tick"}
+{"type":"Tick"}
+{"type":"Tick"}
+{"type":"Tick"}

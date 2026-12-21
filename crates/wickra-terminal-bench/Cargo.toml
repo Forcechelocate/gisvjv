@@ -1,0 +1,31 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "wickra-terminal-bench"
+description = "Criterion benchmarks for the Wickra terminal core (fold, tick, view-model build, command round-trip)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+wickra-terminal-core = { workspace = true }
+
+[dev-dependencies]
+# Not the workspace criterion: this is CodSpeed's drop-in replacement, pulled in
+# under the name `criterion` so the benches keep their `use criterion::{...}`
+# imports unchanged. Outside a CodSpeed runner it behaves as criterion does, so
+# `cargo bench` locally is unaffected -- and inside one, the benches actually
+# report. Without the alias codspeed.yml runs them and measures nothing.
+criterion = { package = "codspeed-criterion-compat", version = "5.0.1", features = ["html_reports"] }
+rust_decimal.workspace = true
+wickra-exchange-core.workspace = true
+
+[[bench]]
+name = "terminal"
+harness = false

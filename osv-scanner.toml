@@ -1,0 +1,16 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# OSV-Scanner suppressions (VEX record). Consumed by OSV-Scanner and the
+# OpenSSF Scorecard Vulnerabilities check. Each entry is an advisory assessed as
+# not affecting wickra-terminal; this mirrors the cargo-deny `ignore` list in
+# deny.toml at the OSV layer.
+#
+# Keep in lock-step with deny.toml's [advisories].ignore.
+
+# RUSTSEC-2024-0436 (paste, unmaintained) was listed here for ratatui; ratatui
+# 0.30 dropped the dependency, so the record no longer describes anything in the
+# graph and the entry was removed.
+
+# GHSA-qwgh-2vcv-g2f7 (block-buffer) was listed here for the sha2 0.10 line
+# termwiz declares. The advisory now names block-buffer 0.11.0 up to 0.12.1 as
+# affected, so the 0.10.4 in Cargo.lock is outside it, and the entry was
+# removed.

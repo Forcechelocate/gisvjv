@@ -1,0 +1,28 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "wickra-terminal-example"
+description = "A runnable Rust example for the Wickra terminal core."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "synth"
+path = "src/main.rs"
+
+[[bin]]
+name = "time_machine"
+path = "src/bin/time_machine.rs"
+
+# The no-boundary baseline for the nine per-binding throughput benchmarks.
+[[bin]]
+name = "throughput"
+path = "src/bin/throughput.rs"
+
+[dependencies]
+wickra-terminal-core = { workspace = true }

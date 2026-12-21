@@ -1,0 +1,48 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>WickraTerminal</RootNamespace>
+    <AssemblyName>WickraTerminal</AssemblyName>
+
+    <PackageId>WickraTerminal</PackageId>
+    <Version>0.2.3</Version>
+    <Authors>kingchenc</Authors>
+    <Description>The data-driven trading-terminal core for .NET over the Wickra C ABI: build a Terminal from a JSON config, drive it with commands, read back frame view-models.</Description>
+    <PackageLicenseExpression>MIT OR Apache-2.0</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/wickra-lib/wickra-terminal</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/wickra-lib/wickra-terminal</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>trading;terminal;tui;streaming;charts;ffi;native</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
+
+    <!-- A symbol package, so a consumer stepping into this assembly reaches
+         source rather than decompiled IL. -->
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+
+    <!-- The XML docs IDEs read for IntelliSense. CS1591 is deliberately NOT
+         suppressed: Terminal is the only public type, it is documented, and a
+         new public member without a doc comment should fail the build rather
+         than ship an empty tooltip. -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);NU5128</NoWarn>
+  </PropertyGroup>
+
+  <!--
+    Supported native runtime identifiers. The release pipeline builds the C ABI
+    per target triple and stages the libraries under
+    WickraTerminal/runtimes/<rid>/native/ before `dotnet pack`:
+      win-x64   win-arm64   linux-x64   linux-arm64   osx-x64   osx-arm64
+  -->
+  <ItemGroup>
+    <None Include="..\README.md" Pack="true" PackagePath="\" />
+    <None Include="../icon.png" Pack="true" PackagePath="\" />
+    <None Include="runtimes/**/native/*" Pack="true" PackagePath="runtimes/" Condition="Exists('runtimes')" />
+  </ItemGroup>
+
+</Project>

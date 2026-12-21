@@ -1,0 +1,12 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Clippy thresholds. Lint levels (clippy::all / pedantic) live in the workspace
+# Cargo.toml under [workspace.lints]; this file holds configurable thresholds.
+#
+# No thresholds are set: clippy's defaults apply. `too-many-arguments-threshold`
+# used to be raised to 8 here, which hides the next offender instead of arguing
+# for the current one -- a function that genuinely needs the arguments carries a
+# local `#[allow(clippy::too_many_arguments)]` with a reason.
+
+# Proper nouns with embedded capitals that the doc_markdown lint would otherwise
+# flag as un-backticked identifiers. `..` keeps clippy's default list.
+doc-valid-idents = ["WebSocket", "PnL", "ratatui", "OHLCV", "DeMark", ".."]

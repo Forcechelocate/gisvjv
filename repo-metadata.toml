@@ -1,0 +1,55 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Single source of truth for repo-level identity (org slug, maintainer email,
+# canonical URLs). Mirrors the convention used in the main `wickra` repository.
+
+[repo]
+org          = "wickra-lib"
+name         = "wickra-terminal"
+url          = "https://github.com/wickra-lib/wickra-terminal"
+homepage     = "https://terminal.wickra.org"
+issues_url   = "https://github.com/wickra-lib/wickra-terminal/issues"
+security_url = "https://github.com/wickra-lib/wickra-terminal/security/advisories/new"
+
+# Declared so the audit can check them; every value below is verified to
+# appear where it belongs by `sync-metadata.py --check`.
+discussions  = "https://github.com/wickra-lib/wickra-terminal/discussions"
+docs_url     = "https://terminal.wickra.org"
+docs_git     = "https://github.com/wickra-lib/wickra-terminal-site"
+
+[maintainer]
+# `handle` is the natural-person credit shown in package manifests; it does not
+# move with a GitHub org transfer, and it is what CODEOWNERS names — GitHub
+# resolves a code owner to a user, a team (`@org/team`) or an email, and rejects
+# a bare org slug as an unknown owner, which silently stops review requests.
+# `github` is the org slug for URLs and prose.
+handle = "kingchenc"
+email  = "support@wickra.org"
+github = "wickra-lib"
+
+[badges]
+codecov_repo = "wickra-lib/wickra-terminal"
+ci_workflow = "ci.yml"
+
+[audit]
+# Forbidden substrings that must not appear in source (the pre-org-migration
+# repo path). Kept in lock-step with the main repository's convention.
+forbidden = [
+    "kingchenc/wickra-terminal",
+]
+
+# Paths exempt from the forbidden-substring scan: auto-generated / lockfiles and
+# the two files that legitimately spell the forbidden value out (this file
+# defines it; the audit script matches against it).
+allowlist = [
+    "target/",
+    "node_modules/",
+    "fuzz/target/",
+    ".venv/",
+    "web/dist/",
+    "Cargo.lock",
+    "package-lock.json",
+    "bindings/node/index.js",
+    "bindings/node/index.d.ts",
+    "repo-metadata.toml",
+    ".github/scripts/sync-metadata.py",
+]

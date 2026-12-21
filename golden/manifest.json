@@ -1,0 +1,94 @@
+{
+  "scenarios": [
+    {
+      "commands": "commands/basic.txt",
+      "config": "configs/basic.json",
+      "expected": "expected/basic.min.json",
+      "name": "basic"
+    },
+    {
+      "commands": "commands/ticker.txt",
+      "config": "configs/ticker.json",
+      "expected": "expected/ticker.min.json",
+      "name": "ticker"
+    },
+    {
+      "commands": "commands/host_feed.txt",
+      "config": "configs/host_feed.json",
+      "expected": "expected/host_feed.min.json",
+      "name": "host_feed"
+    },
+    {
+      "commands": "commands/panels.txt",
+      "config": "configs/panels.json",
+      "expected": "expected/panels.min.json",
+      "name": "panels"
+    },
+    {
+      "commands": "commands/book_deltas.txt",
+      "config": "configs/book_deltas.json",
+      "expected": "expected/book_deltas.min.json",
+      "name": "book_deltas"
+    },
+    {
+      "commands": "commands/footprint.txt",
+      "config": "configs/footprint.json",
+      "expected": "expected/footprint.min.json",
+      "name": "footprint"
+    },
+    {
+      "commands": "commands/indicators.txt",
+      "config": "configs/indicators.json",
+      "expected": "expected/indicators.min.json",
+      "name": "indicators"
+    },
+    {
+      "commands": "commands/pairwise.txt",
+      "config": "configs/pairwise.json",
+      "expected": "expected/pairwise.min.json",
+      "name": "pairwise"
+    },
+    {
+      "commands": "commands/seek.txt",
+      "config": "configs/seek.json",
+      "expected": "expected/seek.min.json",
+      "name": "seek"
+    },
+    {
+      "commands": "commands/timeframe.txt",
+      "config": "configs/timeframe.json",
+      "expected": "expected/timeframe.min.json",
+      "name": "timeframe"
+    },
+    {
+      "commands": "commands/source_lifecycle.txt",
+      "config": "configs/source_lifecycle.json",
+      "expected": "expected/source_lifecycle.min.json",
+      "name": "source_lifecycle"
+    },
+    {
+      "commands": "commands/profiles.txt",
+      "config": "configs/profiles.json",
+      "expected": "expected/profiles.min.json",
+      "name": "profiles"
+    },
+    {
+      "commands": "commands/alt_bars.txt",
+      "config": "configs/alt_bars.json",
+      "expected": "expected/alt_bars.min.json",
+      "name": "alt_bars"
+    },
+    {
+      "commands": "commands/derivatives.txt",
+      "config": "configs/derivatives.json",
+      "expected": "expected/derivatives.min.json",
+      "name": "derivatives"
+    },
+    {
+      "commands": "commands/multi_source.txt",
+      "config": "configs/multi_source.json",
+      "expected": "expected/multi_source.min.json",
+      "name": "multi_source"
+    }
+  ]
+}
